@@ -1,0 +1,10 @@
+[project]
+name = "resq-ai-backend"
+version = "1.0.0"
+description = "RESQ AI - Autonomous Emergency Response & Intelligent Supply Chain Swarm Backend"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"

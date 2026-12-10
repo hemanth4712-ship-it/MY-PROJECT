@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    --bg-void: #050814;
+    --bg-navy: #0a1024;
+    --bg-card: rgba(13, 21, 45, 0.72);
+    --border-glass: rgba(56, 189, 248, 0.16);
+    --accent-blue: #2563eb;
+    --accent-cyan: #06b6d4;
+    --accent-orange: #f97316;
+  }
+
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background: radial-gradient(circle at 15% 10%, rgba(37, 99, 235, 0.14), transparent 38%),
+      radial-gradient(circle at 85% 20%, rgba(6, 182, 212, 0.12), transparent 36%),
+      radial-gradient(circle at 50% 95%, rgba(249, 115, 22, 0.08), transparent 40%),
+      #050814;
+    min-height: 100vh;
+    color: #f1f5f9;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Space Grotesk", "Inter", sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: "JetBrains Mono", monospace;
+  }
+}
+
+.glass-panel {
+  background: linear-gradient(145deg, rgba(14, 23, 48, 0.78), rgba(7, 11, 26, 0.88));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(56, 189, 248, 0.16);
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.glass-panel-hover {
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(6, 182, 212, 0.38);
+  box-shadow: 0 14px 36px -12px rgba(6, 182, 212, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Custom scrollbar for dark command center */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060a18;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(56, 189, 248, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(6, 182, 212, 0.45);
+}
+
+/* Leaflet dark theme adjustments */
+.leaflet-container {
+  background: #070c1c !important;
+  font-family: "Inter", sans-serif;
+}
